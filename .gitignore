@@ -1,0 +1,14 @@
+/dist/
+/backup-*/
+*.exe
+*.pdb
+*.zip
+*.log
+*.jsonl
+window.ini
+check.txt
+stress.txt
+.vs/
+.idea/
+*.png
+!/assets/*.png
